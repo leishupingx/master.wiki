@@ -1,4 +1,4 @@
 # manage
 ## this is my project
 
-[Github](next)
+[next](next)
