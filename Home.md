@@ -1,5 +1,4 @@
-=== manage ===
+# manage
+## this is my project
 
-this is my project
-
-[wiki:others]
+[Github](next)
